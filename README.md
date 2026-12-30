@@ -4,11 +4,12 @@
 
 该程序将 UWB1、UWB2、UWB3、UWB4 四个子波段的观测数据合并为连续的宽带数据。根据接收机实测性能（[Performance of FAST with an Ultra-Wide Bandwidth Receiver at 500–3300 MHz](https://doi.org/10.1088/1674-4527/acd58e)），单个观测数据仅贡献其所属频率范围内的通道（硬编码）：
 
-子波段	频率范围
-UWB-1	0 – 950 MHz
-UWB-2	950 – 1750 MHz
-UWB-3	1750 – 2550 MHz
-UWB-4	2550 – 3500 MHz
+| 子波段 | 频率范围 |
+|--------|----------|
+| UWB-1  | 0 – 950 MHz |
+| UWB-2  | 950 – 1750 MHz |
+| UWB-3  | 1750 – 2550 MHz |
+| UWB-4  | 2550 – 3500 MHz |
 
 核心功能
 
