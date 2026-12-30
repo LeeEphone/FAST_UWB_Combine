@@ -50,28 +50,25 @@
 
 ```bash
 # 默认：从 3300 MHz 向下取 10240 个通道
-python fast_uwb_combine.py
+python fast_uwb_combine.py ./orig_dir
 
-# 从 3500 MHz 向下取
-python fast_uwb_combine.py -max 3500 -nchan 10240
+# 从 3500 MHz 向下取 10240 个通道
+python fast_uwb_combine.py -max 3500 -nchan 10240 ./orig_dir
 
-# 从 100 MHz 向上取
-python fast_uwb_combine.py -min 100 -nchan 10240
+# 从 100 MHz 向上取 8196 个通道
+python fast_uwb_combine.py -min 100 -nchan 8196 ./orig_dir
 
 # 指定输出目录
-python fast_uwb_combine.py -o ./myoutput
-
-# 指定输入目录与输出目录
-python fast_uwb_combine.py ./data -o ./out
+python fast_uwb_combine.py -o ./out ./orig_dir
 
 # 只处理编号 20
-python fast_uwb_combine.py -num 20
+python fast_uwb_combine.py -num 20 ./orig_dir
 
 # 处理多个指定编号
-python fast_uwb_combine.py -num 101,30,15
+python fast_uwb_combine.py -num 101,30,15 ./orig_dir
 
 # 合并后随机抽样验证
-python fast_uwb_combine.py -test
+python fast_uwb_combine.py -test ./orig_dir
 
 # 验证已有合并文件
 python fast_uwb_combine.py -testfits merged.fits ./orig_dir
