@@ -103,3 +103,9 @@ python fast_uwb_combine.py -clean -o ./out
 - **建议在处理关键数据前先用测试数据验证配置。**
 
 - **对于科学发表，请引用相关参考文献。**
+
+---
+
+## 联系与反馈
+
+如有问题或建议，请联系：**liyifeng@ntsc.ac.cn**
